@@ -23,7 +23,7 @@ loginForm.addEventListener("submit", function (e) {
   if (email === user.email && password === user.password) {
     alert("Đăng nhập thành công!");
     localStorage.setItem("isLogin", "true");
-    window.location.href = "/Home/home.html";
+    window.location.href = "/home.html";
   } else {
     alert("Email hoặc mật khẩu không đúng!");
   }

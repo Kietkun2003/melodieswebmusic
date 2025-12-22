@@ -34,5 +34,5 @@ signupForm.addEventListener("submit", function (e) {
   localStorage.setItem("user", JSON.stringify(user));
 
   alert("Đăng ký thành công! Vui lòng đăng nhập.");
-  window.location.href; //= "./Login/login.html"; // ko ăn đg dẫn
+  window.location.href = "login.html"; // ko ăn đg dẫn
 });
