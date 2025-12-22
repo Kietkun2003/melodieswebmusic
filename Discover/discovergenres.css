@@ -1,0 +1,80 @@
+.weekly-1 h2 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 20px;
+  padding-left: 20px;
+
+  span {
+    color: #ff2fb2;
+    margin-left: 10px;
+  }
+}
+
+.music-genres {
+  display: flex;
+  justify-content: space-around;
+  padding: 10px 40px;
+  gap: 24px;
+}
+
+.genres {
+  width: 230px;
+  height: 170px;
+  border-radius: 5px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.3s ease;
+
+  img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s ease;
+  }
+}
+
+.button-all {
+  display: flex;
+  justify-content: center;
+}
+
+.genres:hover {
+  background: #262626;
+  transform: translateY(-4px);
+}
+
+.genres:hover img {
+  transform: scale(1.05);
+}
+
+.view-all-btn {
+  background: none;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 32px;
+
+  i {
+    width: 80px;
+    height: 80px;
+    background: #111;
+    border-radius: 50%;
+    font-size: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  span {
+    font-size: 20px;
+    font-weight: 600;
+  }
+}
+.artists-1:hover img,
+.view-all-btn:hover i {
+  transform: scale(1.05);
+}

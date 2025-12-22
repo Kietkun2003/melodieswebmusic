@@ -1,0 +1,107 @@
+.artist-carousel {
+  margin: 30px;
+  width: 901px;
+  margin: 30px auto; /* canh giữa */
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+.artist-carousel img {
+  height: 344px;
+  object-fit: cover;
+}
+
+.artist-carousel .carousel-item::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.75) 0%,
+    rgba(0, 0, 0, 0.45) 40%,
+    rgba(0, 0, 0, 0.1) 70%,
+    transparent 100%
+  );
+  z-index: 1;
+}
+
+.custom-caption {
+  position: absolute;
+  left: 40px;
+  top: 50%;
+  transform: translateY(-50%);
+  text-align: left;
+  max-width: 420px;
+  z-index: 2;
+
+  h2 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+
+  p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.85);
+  }
+
+  p span {
+    color: #ff4fcf;
+  }
+}
+
+.custom-caption .custom-caption .caption-buttons {
+  margin-top: 18px;
+  display: flex;
+  gap: 14px;
+}
+
+.btn-listen {
+  background: linear-gradient(90deg, #ff2fb2, #ff6fd8);
+  color: #fff;
+  border-radius: 20px;
+  padding: 8px 22px;
+  border: none;
+  font-size: 14px;
+  box-shadow: 0 0 14px rgba(255, 47, 178, 0.8);
+}
+
+.btn-follow {
+  background: transparent;
+  color: #00eaff;
+  border: 1px solid #00eaff;
+  border-radius: 20px;
+  padding: 8px 22px;
+  font-size: 14px;
+}
+
+.carousel-indicators {
+  bottom: 12px;
+}
+
+.carousel-indicators button {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: #777;
+  margin: 0 4px;
+}
+
+.carousel-indicators .active {
+  background-color: #ff4fcf;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+  width: 44px;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-size: 14px;
+  width: 36px;
+  height: 36px;
+  background-color: rgba(0, 0, 0, 0.5);
+  border-radius: 50%;
+}

@@ -1,0 +1,90 @@
+.footer {
+  display: grid;
+  grid-template-columns: 2.2fr 1fr 1fr 1fr 1fr;
+  gap: 40px;
+  padding: 50px 60px;
+  background: #3a2636;
+  color: #fff;
+}
+
+.footer-about h2 {
+  font-size: 26px;
+  margin-bottom: 16px;
+}
+
+.footer-about p {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #ddd;
+}
+
+.pink {
+  color: #ff2fb2;
+}
+
+.blue {
+  color: #00bcd4;
+}
+
+.footer-links h2 {
+  font-size: 20px;
+  margin-bottom: 16px;
+  position: relative;
+}
+
+.footer-links h2::after {
+  content: "";
+  display: block;
+  width: 50px;
+  height: 2px;
+  background: #fff;
+  margin-top: 6px;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  font-size: 14px;
+  margin-bottom: 10px;
+  color: #ddd;
+  cursor: pointer;
+}
+
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.footer-brand .logo {
+  font-size: 28px;
+  color: #ff2fb2;
+  margin-bottom: 20px;
+}
+
+.socials {
+  display: flex;
+  gap: 16px;
+}
+
+.socials i {
+  font-size: 20px;
+  cursor: pointer;
+  color: #fff;
+}
+
+.copyright {
+  background: #493042;
+  color: #ccc;
+  text-align: center;
+  padding: 14px 0;
+  font-size: 13px;
+
+  span {
+    color: rgb(165, 152, 84);
+  }
+}

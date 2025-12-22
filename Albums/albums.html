@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+      integrity="sha384-tViUnnbYAV00FLIhhi3v/dWt3Jxw4gZQcNoSCxCIFNJVCx7/D55/wXsrNIRANwdD"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+
+    <link rel="stylesheet" href="albumsfooter.css">
+    <link rel="stylesheet" href="albumsleft.css" />
+    <link rel="stylesheet" href="albumsbanner.css">
+    <link rel="stylesheet" href="albumscontentbanner.css">
+    <link rel="stylesheet" href="albumstable.css">
+    <title>Home</title>
+  </head>
+  <body>
+    <div class="container-total">
+      <!-- Menu-left -->
+      <div class="menu-left">
+        <h1>Melodies</h1>
+        <span>Menu</span>
+        <ul class="menu-1">
+          <li>
+            <a href="/Home/home.html">
+              <i class="bi bi-house"></i>
+              Home
+            </a>
+          </li>
+
+          <li class="discover">
+            <a href="/Discover/Discover.html">
+              <i class="bi bi-compass"></i>
+              Discover
+            </a>
+          </li>
+
+          <li class="albums">
+            <a href="/Albums/albums.html">
+              <i class="bi bi-disc"></i>
+              Albums
+            </a>
+          </li>
+
+          <li>
+            <a href="/Artists/artists.html">
+              <i class="bi bi-person"></i>
+              Artists</a
+            >
+          </li>
+        </ul>
+
+        <!-- Library -->
+        <span>Library</span>
+        <ul class="menu-2">
+          <li>
+            <a href="#">
+              <i class="bi bi-clock"></i>
+              Recently Added
+            </a>
+          </li>
+
+          <li>
+            <a href="#">
+              <i class="bi bi-file-plus"></i>
+              Most played
+            </a>
+          </li>
+        </ul>
+
+        <!-- Playlist and favorite -->
+        <span>Playlist and favorite</span>
+        <ul class="menu-3">
+          <li>
+            <a href="#">
+              <i class="bi bi-heart"></i>
+              Your favorites
+            </a>
+          </li>
+
+          <li>
+            <a href="#">
+              <i class="bi bi-music-note-list"></i>
+              Your playlist
+            </a>
+          </li>
+
+          <li>
+            <a href="#" class="add-playlist">
+              <i class="bi bi-database-add"></i>
+              Add playlist
+            </a>
+          </li>
+        </ul>
+
+        <!-- general -->
+        <span>general</span>
+        <ul class="menu-3">
+          <li>
+            <a href="#">
+              <i class="bi bi-gear"></i>
+              Setting
+            </a>
+          </li>
+
+          <li>
+            <a href="#">
+              <i class="bi bi-box-arrow-left"></i>
+              Login
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Menu-right -->
+      <div class="menu-right">
+
+        <!-- Music Genres -->
+        <section class="mix-banner">
+          <ul class="albums-header-list">
+
+            <li class="albums-back">
+                <a href="/Home/home.html" class="back-btn" >
+                <i class="bi bi-box-arrow-left"></i>
+                </a>
+            </li>
+
+            <li class="albums-menu">
+              <nav>
+                <ul class="menu-list">
+                  <li><a href="#">Share</a></li>
+                  <li><a href="#">About</a></li>
+                  <li><a href="#">Premium</a></li>
+                  <li><a href="#"> <i class="bi bi-person-circle"></i></a></li>
+                </ul>
+              </nav>
+            </li>
+          </ul>
+
+          <div class="mix-content">
+            <img src="./trending.jpg" class="mix-cover" alt=""  />
+
+            <div class="mix-info">
+              <h2>Trending songs <span>mix</span></h2>
+              <p class="artists">
+                Tate McRae, Nightmares, The Neighbourhood, Doja Cat and more
+              </p>
+            
+            <div class="mix-all">
+              <div class="mix-meta">
+                <span>20 songs</span>
+                <span class="dot"></span>
+                <span>1h 36m</span>
+              </div>
+
+              <div class="mix-actions">
+                <h2>Play all</h2>
+                <button class="play-all">
+                  <i class="bi bi-play-fill"></i>
+                </button>
+              </div>
+            </div>
+            </div>
+          </div>
+        </section>
+        <!-- songs-table -->
+        <table class="songs-table">
+          <thead>
+            <tr>
+              <th></th>
+              <th></th>
+              <th>Relase Date</th>
+              <th>Album</th>
+              <th>Time</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td><h4>1</h4></td>
+              <td class="song-info">
+                <img src="./Sorfcore.jpg" alt="Softcore">
+                <div class="content-info">
+                  <strong>Softcore</strong>
+                  <p>The neighbourhood</p>
+                </div>
+              </td>
+              <td>Nov 4, 2023</td>
+              <td>Hard to Imagine the Neighbourhood Ever Changing</td>
+              <td ><i class="bi bi-heart"></i></td>
+              <td>3:26</td>
+              <td class="more"><i class="bi bi-three-dots"></i></td>
+            </tr>
+
+            <tr>
+              <td><h4>2</h4></td>
+              <td class="song-info">
+                <img src="./Skyfall Beats.jpg" alt="Softcore">
+                <div class="content-info">
+                  <strong>Skyfall Beats</strong>
+                  <p>nightmares</p>
+                </div>
+              </td>
+              <td>Oct 26, 2023</td>
+              <td>nightmares</td>
+              <td ><i class="bi bi-heart"></i></td>
+              <td>2:45</td>
+              <td class="more"><i class="bi bi-three-dots"></i></td>
+            </tr>
+
+            <tr>
+              <td><h4>3</h4></td>
+              <td class="song-info">
+                <img src="./Greedy.jpg" alt="Softcore">
+                <div class="content-info">
+                  <strong>Greedy</strong>
+                  <p>tate mcrae</p>
+                </div>
+              </td>
+              <td>Nov 30, 2023</td>
+              <td>Greedy</td>
+              <td ><i class="bi bi-heart"></i></td>
+              <td>2:11</td>
+              <td class="more"><i class="bi bi-three-dots"></i></td>
+            </tr>
+
+            <tr>
+              <td><h4>4</h4></td>
+              <td class="song-info">
+                <img src="./Lovin On me.jpg" alt="Softcore">
+                <div class="content-info">
+                  <strong>Lovin On me</strong>
+                  <p> jack harlow</p>
+                </div>
+              </td>
+              <td>Dec 15, 2023</td>
+              <td>Lovin On me</td>
+              <td ><i class="bi bi-heart"></i></td>
+              <td>2:18</td>
+              <td class="more"><i class="bi bi-three-dots"></i></td>
+            </tr>
+
+            <tr>
+              <td><h4>5</h4></td>
+              <td class="song-info">
+                <img src="./pain the town red.jpg" alt="Softcore">
+                <div class="content-info">
+                  <strong>pain the town red</strong>
+                  <p>Doja Cat</p>
+                </div>
+              </td>
+              <td>Dec 29, 2023</td>
+              <td>Paint The Town Red</td>
+              <td ><i class="bi bi-heart"></i></td>
+              <td>3:51</td>
+              <td class="more"><i class="bi bi-three-dots"></i></td>
+            </tr>
+
+            <tr>
+              <td><h4>6</h4></td>
+              <td class="song-info">
+                <img src="./Dancin On Night.jpg" alt="Softcore">
+                <div class="content-info">
+                  <strong>Dancin On Night</strong>
+                  <p>Dualipa</p>
+                </div>
+              </td>
+              <td>may 27, 2023</td>
+              <td>Dance The Night(From Barbie Movie)</td>
+              <td ><i class="bi bi-heart"></i></td>
+              <td>2:56</td>
+              <td class="more"><i class="bi bi-three-dots"></i></td>
+            </tr>
+
+            <tr>
+              <td><h4>7</h4></td>
+              <td class="song-info">
+                <img src="./Water.jpg" alt="Softcore">
+                <div class="content-info">
+                  <strong>Water</strong>
+                  <p>Tyla</p>
+                </div>
+              </td>
+              <td>Oct 21, 2023</td>
+              <td>Water</td>
+              <td ><i class="bi bi-heart"></i></td>
+              <td>3:20</td>
+              <td class="more"><i class="bi bi-three-dots"></i></td>
+            </tr>
+
+            <tr>
+              <td><h4>8</h4></td>
+              <td class="song-info">
+                <img src="./Push your limits.jpg" alt="Softcore">
+                <div class="content-info">
+                  <strong>Push your limits</strong>
+                  <p>Brian michael</p>
+                </div>
+              </td>
+              <td>Jan 2, 2024</td>
+              <td>Push your limits</td>
+              <td ><i class="bi bi-heart"></i></td>
+              <td>2:24</td>
+              <td class="more"><i class="bi bi-three-dots"></i></td>
+            </tr>
+
+            <tr>
+              <td><h4>9</h4></td>
+              <td class="song-info">
+                <img src="./Houdini.jpg" alt="Softcore">
+                <div class="content-info">
+                  <strong>Houdini</strong>
+                  <p>Dualipa</p>
+                </div>
+              </td>
+              <td>Dec 12, 2023</td>
+              <td>Houdini</td>
+              <td ><i class="bi bi-heart"></i></td>
+              <td>3:05</td>
+              <td class="more"><i class="bi bi-three-dots"></i></td>
+            </tr>
+
+            <tr>
+              <td><h4>10</h4></td>
+              <td class="song-info">
+                <img src="./Lala.jpg" alt="Softcore">
+                <div class="content-info">
+                  <strong>Lala</strong>
+                  <p>myke towers</p>
+                </div>
+              </td>
+              <td>Nov 20, 2023</td>
+              <td>La vida es una</td>
+              <td ><i class="bi bi-heart"></i></td>
+              <td>3:17</td>
+              <td class="more"><i class="bi bi-three-dots"></i></td>
+            </tr>
+
+            <tr>
+              <td><h4>11</h4></td>
+              <td class="song-info">
+                <img src="./I Wanaa Be Yours.jpg" alt="Softcore">
+                <div class="content-info">
+                  <strong>I Wanaa Be Yours</strong>
+                  <p>arctic monkeys</p>
+                </div>
+              </td>
+              <td>Sep 9, 2023</td>
+              <td>AM</td>
+              <td ><i class="bi bi-heart"></i></td>
+              <td>3:03</td>
+              <td class="more"><i class="bi bi-three-dots"></i></td>
+            </tr>
+
+            <tr>
+              <td><h4>12</h4></td>
+              <td class="song-info">
+                <img src="./Paradise.jpg" alt="Softcore">
+                <div class="content-info">
+                  <strong>Paradise</strong>
+                  <p>braaheim</p>
+                </div>
+              </td>
+              <td>Jul 5, 2023</td>
+              <td>Paradise</td>
+              <td ><i class="bi bi-heart"></i></td>
+              <td>2:30</td>
+              <td class="more"><i class="bi bi-three-dots"></i></td>
+            </tr>
+
+            <tr>
+              <td><h4>13</h4></td>
+              <td class="song-info">
+                <img src="./As It Was.jpg" alt="Softcore">
+                <div class="content-info">
+                  <strong>As It Was</strong>
+                  <p>Harry Styles</p>
+                </div>
+              </td>
+              <td>Sep 14, 2022</td>
+              <td>As It Was</td>
+              <td ><i class="bi bi-heart"></i></td>
+              <td>2:47</td>
+              <td class="more"><i class="bi bi-three-dots"></i></td>
+            </tr>
+
+            <tr>
+              <td><h4>14</h4></td>
+              <td class="song-info">
+                <img src="./Another Love.jpg" alt="Softcore">
+                <div class="content-info">
+                  <strong>Another Love</strong>
+                  <p>Tom Odell</p>
+                </div>
+              </td>
+              <td>Dec 19, 2013</td>
+              <td>Another Love</td>
+              <td ><i class="bi bi-heart"></i></td>
+              <td>4:06</td>
+              <td class="more"><i class="bi bi-three-dots"></i></td>
+            </tr>
+
+            <tr>
+              <td><h4>15</h4></td>
+              <td class="song-info">
+                <img src="./Daylight.jpg" alt="Softcore">
+                <div class="content-info">
+                  <strong>Daylight</strong>
+                  <p>david kushner</p>
+                </div>
+              </td>
+              <td>Jun 16, 2022</td>
+              <td>Daylight</td>
+              <td ><i class="bi bi-heart"></i></td>
+              <td>3:32</td>
+              <td class="more"><i class="bi bi-three-dots"></i></td>
+            </tr>
+
+            <tr>
+              <td><h4>16</h4></td>
+              <td class="song-info">
+                <img src="./Beggin.jpg" alt="Softcore">
+                <div class="content-info">
+                  <strong>Beggin</strong>
+                  <p>Måneskin</p>
+                </div>
+              </td>
+              <td>Feb 27, 2017</td>
+              <td>Chosen</td>
+              <td ><i class="bi bi-heart"></i></td>
+              <td>3:31</td>
+              <td class="more"><i class="bi bi-three-dots"></i></td>
+            </tr>
+
+            <tr>
+              <td><h4>17</h4></td>
+              <td class="song-info">
+                <img src="./What Was I Made F....jpg" alt="Softcore">
+                <div class="content-info">
+                  <strong>What Was I Made F...</strong>
+                  <p>Billie eilish/p>
+                </div>
+              </td>
+              <td>Sep 6, 2023</td>
+              <td>What Was I Made For</td>
+              <td ><i class="bi bi-heart"></i></td>
+              <td>3:42</td>
+              <td class="more"><i class="bi bi-three-dots"></i></td>
+            </tr>
+
+            <tr>
+              <td><h4>18</h4></td>
+              <td class="song-info">
+                <img src="./Daddy Issues.jpg" alt="Softcore">
+                <div class="content-info">
+                  <strong>Daddy Issues</strong>
+                  <p>The Neighbourhood</p>
+                </div>
+              </td>
+              <td>Aug 21, 2015</td>
+              <td>Wiped out</td>
+              <td ><i class="bi bi-heart"></i></td>
+              <td>4:20</td>
+              <td class="more"><i class="bi bi-three-dots"></i></td>
+            </tr>
+
+            <tr>
+              <td><h4>19</h4></td>
+              <td class="song-info">
+                <img src="./Rolling In The Deep.jpg" alt="Softcore">
+                <div class="content-info">
+                  <strong>Rolling In The Deep</strong>
+                  <p>Adele</p>
+                </div>
+              </td>
+              <td>Jun 5, 2011</td>
+              <td>Adele 21</td>
+              <td ><i class="bi bi-heart"></i></td>
+              <td>3:48</td>
+              <td class="more"><i class="bi bi-three-dots"></i></td>
+            </tr>
+
+            <tr>
+              <td><h4>20</h4></td>
+              <td class="song-info">
+                <img src="./OneShot.jpg" alt="Softcore">
+                <div class="content-info">
+                  <strong>OneShot</strong>
+                  <p>mhst</p>
+                </div>
+              </td>
+              <td>Dec 14, 2023</td>
+              <td>Toca Donka</td>
+              <td ><i class="bi bi-heart"></i></td>
+              <td>1:15</td>
+              <td class="more"><i class="bi bi-three-dots"></i></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <!-- viết tiếp ở dưới  -->
+
+        <!-- Footer -->
+           <footer class="footer">
+              <div class="footer-about">
+                <h2>About</h2>
+                <p>
+                  Melodies is a website that has been created for over
+                  <span class="pink">5 year’s</span> now and it is one of the most famous
+                  music player website’s in the world. in this website you can listen and
+                  download songs for free. also of you want no limitation you can buy our
+                  <span class="blue">premium pass’s</span>.
+                </p>
+              </div>
+
+              <div class="footer-links">
+                <h2>Melodi</h2>
+                <ul>
+                  <li>Songs</li>
+                  <li>Radio</li>
+                  <li>Podcast</li>
+                </ul>
+              </div>
+
+              <div class="footer-links">
+                <h2>Access</h2>
+                <ul>
+                  <li>Explor</li>
+                  <li>Artists</li>
+                  <li>Playlists</li>
+                  <li>Albums</li>
+                  <li>Trending</li>
+                </ul>
+              </div>
+
+              <div class="footer-links">
+                <h2>Contact</h2>
+                <ul>
+                  <li>About</li>
+                  <li>Policy</li>
+                  <li>Social Media</li>
+                  <li>Support</li>
+                </ul>
+              </div>
+
+              <div class="footer-brand">
+                <h2 class="logo">Melodies</h2>
+                <div class="socials">
+                  <i class="bi bi-facebook"></i>
+                  <i class="bi bi-instagram"></i>
+                  <i class="bi bi-twitter"></i>
+                  <i class="bi bi-telephone"></i>
+                </div>
+              </div>
+            </footer>
+            <div class="copyright">
+              © 2025 <span>DN__TK</span> 
+            </div>
+          <!--viết tiếp bên dưới-->
+        </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+      integrity="sha384-tViUnnbYAV00FLIhhi3v/dWt3Jxw4gZQcNoSCxCIFNJVCx7/D55/wXsrNIRANwdD"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="menuleft.css" />
+    <link rel="stylesheet" href="menuright.css" />
+    <link rel="stylesheet" href="menubanner.css" />
+    <link rel="stylesheet" href="menu1.css" />
+    <link rel="stylesheet" href="menutrending.css">
+    <link rel="stylesheet" href="menuartists.css">
+    <link rel="stylesheet" href="menuvideo.css">
+    <link rel="stylesheet" href="menualbums.css">
+    <link rel="stylesheet" href="menuplaylists.css">
+    <link rel="stylesheet" href="content.css">
+    <link rel="stylesheet" href="footer.css">
+    <title>Home</title>
+  </head>
+  <body>
+    <div class="container-total">
+      <!-- Menu-left -->
+      <div class="menu-left">
+        <h1>Melodies</h1>
+        <span>Menu</span>
+        <ul class="menu-1">
+          <li class="home">
+            <a href="/Home/home.html">
+              <i class="bi bi-house"></i>
+              Home
+            </a>
+          </li>
+
+          <li>
+            <a href="/Discover/Discover.html">
+              <i class="bi bi-compass"></i>
+              Discover
+            </a>
+          </li>
+
+          <li>
+            <a href="/Albums/albums.html">
+              <i class="bi bi-disc"></i>
+              Albums
+            </a>
+          </li>
+
+          <li>
+            <a href="/Artists/artists.html">
+              <i class="bi bi-person"></i>
+              Artists</a
+            >
+          </li>
+        </ul>
+
+        <!-- Library -->
+        <span>Library</span>
+        <ul class="menu-2">
+          <li>
+            <a href="#">
+              <i class="bi bi-clock"></i>
+              Recently Added
+            </a>
+          </li>
+
+          <li>
+            <a href="#">
+              <i class="bi bi-file-plus"></i>
+              Most played
+            </a>
+          </li>
+        </ul>
+
+        <!-- Playlist and favorite -->
+        <span>Playlist and favorite</span>
+        <ul class="menu-3">
+          <li>
+            <a href="#">
+              <i class="bi bi-heart"></i>
+              Your favorites
+            </a>
+          </li>
+
+          <li>
+            <a href="#">
+              <i class="bi bi-music-note-list"></i>
+              Your playlist
+            </a>
+          </li>
+
+          <li>
+            <a href="#" class="add-playlist">
+              <i class="bi bi-database-add"></i>
+              Add playlist
+            </a>
+          </li>
+        </ul>
+
+        <!-- general -->
+        <span>general</span>
+        <ul class="menu-3">
+          <li>
+            <a href="#">
+              <i class="bi bi-gear"></i>
+              Setting
+            </a>
+          </li>
+
+          <li>
+            <a href="#">
+              <i class="bi bi-box-arrow-left"></i>
+              Login
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Menu-right -->
+      <div class="menu-right">
+        <header>
+          <ul class="nav justify-content-between align-items-center">
+            <li class="nav-item">
+              <input
+                type="search"
+                placeholder="Search for musics, artists, albums..."
+              />
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link active" href="#">About</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#">Contact</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#">Premuin</a>
+            </li>
+
+            <li class="nav-item">
+              <div class="btn-button">
+                <a href="/Login/loginpage.html" class="btn home-login">Login</a>
+                <a href="/Signup/Singup.html" class="btn home-signup">Sign Up</a>
+              </div>
+            </li>
+          </ul>
+        </header>
+
+        <!-- Banner -->
+        <div
+          id="artistCarousel"
+          class="carousel slide artist-carousel"
+          data-bs-ride="carousel"
+        >
+          <!-- indicators -->
+          <div class="carousel-indicators">
+            <button
+              type="button"
+              data-bs-target="#artistCarousel"
+              data-bs-slide-to="0"
+              class="active"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#artistCarousel"
+              data-bs-slide-to="1"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#artistCarousel"
+              data-bs-slide-to="2"
+            ></button>
+          </div>
+
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img
+                src="./banner.jpg"
+                class="d-block w-100"
+                alt="Billie Eilish"
+              />
+
+              <div class="carousel-caption custom-caption">
+                <h2>Billie eilish</h2>
+                <p>
+                  You can have easy access to every song of billie eilish by
+                  just clicking on the <span>Listen now</span> button. You can
+                  also <span>follow</span> him too for supporting him and
+                  keeping it up with what he does.
+                </p>
+
+                <div class="caption-buttons">
+                  <button class="btn btn-listen">Listen Now</button>
+                  <button class="btn btn-follow">Follow</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <img src="./banner.jpg" class="d-block w-100" alt="Artist" />
+            </div>
+
+            <div class="carousel-item">
+              <img src="./banner.jpg" class="d-block w-100" alt="Artist" />
+            </div>
+          </div>
+
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#artistCarousel"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#artistCarousel"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon"></span>
+          </button>
+        </div>
+
+        <!-- menu1 -->
+        <section class="weekly-1">
+          <div class="weekly-2">
+            <h2>Weekly Top <span>Songs</span></h2>
+          </div>
+
+          <div class="weekly-3">
+            <div class="song-card">
+              <img src="./Whatever It Takes.jpg" alt="" />
+              <div class="song-info">
+                <h4>Whatever It Takes</h4>
+                <p>Imagne Dragons 🎵</p>
+              </div>
+            </div>
+
+            <div class="song-card">
+              <img src="./Skyfall.jpg" alt="" />
+              <div class="song-info">
+                <h4>Skyfall</h4>
+                <p>Adele🎵</p>
+              </div>
+            </div>
+            
+            <div class="song-card">
+              <img src="./Superman.jpg" alt="" />
+              <div class="song-info">
+                <h4>Superman</h4>
+                <p>Eminiem🎵</p>
+              </div>
+            </div>
+
+            <div class="song-card">
+              <img src="./Softcore.jpg" alt="" />
+              <div class="song-info">
+                <h4>Softcore</h4>
+                <p>The neighberhood🎵</p>
+              </div>
+            </div>
+
+            <div class="song-card">
+              <img src="./The Lonliest.jpg" alt="" />
+              <div class="song-info">
+                <h4>The Lonliest</h4>
+                <p>Måneskin🎵</p>
+              </div>
+            </div>
+
+            <div class="song-card view-all-card">
+                <div class="view-all-content">
+                    <span class="view-all-icon">+</span>
+                    <p>View All</p>
+                </div>
+            </div>
+        </section>
+        <!-- menu2 -->
+         <section class="weekly-1">
+          <div class="weekly-2">
+            <h2>New Release <span>Songs</span></h2>
+          </div>
+
+          <div class="weekly-3">
+            <div class="song-card">
+              <img src="./Time.jpg" alt="" />
+              <div class="song-info">
+                <h4>Time</h4>
+                <p>Luciano🎵</p>
+              </div>
+            </div>
+
+            <div class="song-card">
+              <img src="./112.jpg" alt="" />
+              <div class="song-info">
+                <h4>112</h4>
+                <p>jazzek🎵</p>
+              </div>
+            </div>
+            
+            <div class="song-card">
+              <img src="./We don’t care.jpg" alt="" />
+              <div class="song-info">
+                <h4>We don't care</h4>
+                <p>Kyanu & Dj Gullum🎵</p>
+              </div>
+            </div>
+
+            <div class="song-card">
+              <img src="./Who I Am.jpg" alt="" />
+              <div class="song-info">
+                <h4>Who I Am</h4>
+                <p>Alan Walker &  Elias🎵</p>
+              </div>
+            </div>
+
+            <div class="song-card">
+              <img src="./Baixo.jpg" alt="" />
+              <div class="song-info">
+                <h4>Baixo</h4>
+                <p>XXAnteria🎵</p>
+              </div>
+            </div>
+
+            <div class="song-card view-all-card">
+                <div class="view-all-content">
+                    <span class="view-all-icon">+</span>
+                    <p>View All</p>
+                </div>
+            </div>
+        </section>
+        <!-- trending -->
+        <div class="weekly-3">
+            <h2>New Release <span>Songs</span></h2>
+        </div>
+        
+        <div class="table-wrapper">
+        <table class="table">
+          <thead>
+            <tr>
+              <th scope="col"></th>
+              <th scope="col"></th>
+              <th scope="col">Relase Date</th>
+              <th scope="col">Album</th>
+              <th scope="col">Time</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">#1</th>
+              <td class="top-trending">
+                <img class="albums-song" src="./Softcore.jpg" alt="">
+                <div class="name-song">
+                  <h4>Softcore</h4>
+                  <p>The neighbourhood</p></div>
+              </td>
+              <td>Nov 4, 2023</td>
+              <td>Hard to Imagine the Neighbourhood Ever Changing</td>
+              <td>
+                <i class="bi bi-heart"></i>
+                <span>3:26</span>
+              </td>
+              </div>
+            </tr>
+
+            <tr>
+              <th scope="row">#2</th>
+              <td class="top-trending">
+                <img class="albums-song" src="./Skyfall Beats.jpg" alt="">
+                <div class="name-song">
+                  <h4>Skyfall Beats</h4>
+                  <p>nightmares</p></div>
+              </td>
+              <td>Oct 26, 2023</td>
+              <td>nightmares</td>
+              <td>
+                <i class="bi bi-heart"></i>
+                <span>2:45</span>
+              </td>
+              </div>
+            </tr>
+
+            <tr>
+              <th scope="row">#3</th>
+              <td class="top-trending">
+                <img class="albums-song" src="./Greedy.jpg" alt="">
+                <div class="name-song">
+                  <h4>Greedy</h4>
+                  <p>tate mcrae</p></div>
+              </td>
+              <td>Dec 30, 2023</td>
+              <td>Greedy</td>
+              <td>
+                <i class="bi bi-heart"></i>
+                <span>2:11</span>
+              </td>
+              </div>
+            </tr>
+
+            <tr>
+              <th scope="row">#4</th>
+              <td class="top-trending">
+                <img class="albums-song" src="./Lovin On me.jpg" alt="">
+                <div class="name-song">
+                  <h4>Lovin On me</h4>
+                  <p> jack harlow</p></div>
+              </td>
+              <td>Dec 30, 2023</td>
+              <td>Lovin On me</td>
+              <td>
+                <i class="bi bi-heart"></i>
+                <span>2:18</span>
+              </td>
+              </div>
+            </tr>
+
+            <tr>
+              <th scope="row">#5</th>
+              <td class="top-trending">
+                <img class="albums-song" src="./pain the town red.jpg" alt="">
+                <div class="name-song">
+                  <h4>pain the town red</h4>
+                  <p>Doja Cat</p></div>
+              </td>
+              <td>Dec 29, 2023</td>
+              <td>Paint The Town Red</td>
+              <td>
+                <i class="bi bi-heart"></i>
+                <span>3:51</span>
+              </td>
+              </div>
+            </tr>
+
+            <tr>
+              <th scope="row">#6</th>
+              <td class="top-trending">
+                <img class="albums-song" src="./Dancin On Night.jpg" alt="">
+                <div class="name-song">
+                  <h4>Dancin On Night</h4>
+                  <p>Dualipa</p></div>
+              </td>
+              <td>may 27, 2023</td>
+              <td>Dance The Night(From Barbie Movie)</td>
+              <td>
+                <i class="bi bi-heart"></i>
+                <span>2:56</span>
+              </td>
+              </div>
+            </tr>
+
+            <tr>
+              <th scope="row">#7</th>
+              <td class="top-trending">
+                <img class="albums-song" src="./Water.jpg" alt="">
+                <div class="name-song">
+                  <h4>Water</h4>
+                  <p>Tyla</p></div>
+              </td>
+              <td>Dec 10, 2023</td>
+              <td>Water</td>
+              <td>
+                <i class="bi bi-heart"></i>
+                <span>3:20</span>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        <button class="add-view"><i class="bi bi-plus-lg"></i> View All</button>
+    </div>
+
+        <!--Popular Artists  -->
+          <div class="weekly-3">
+            <h2>Popular<span>Artists</span></h2>
+          </div>
+           <div class="artists">
+            <div class="artists-1">
+              <img src="./Eminiem.jpg" alt="">
+              <h3>Eminiem</h3>
+            </div>
+
+            <div class="artists-1">
+              <img src="./Imagne Dragons.jpg" alt="">
+              <h3>Imagne Dragons</h3>
+            </div>
+
+            <div class="artists-1">
+              <img src="./Adele.jpg" alt="">
+              <h3>Adele</h3>
+            </div>
+
+            <div class="artists-1">
+              <img src="./Lana Del Ray.jpg" alt="">
+              <h3>Lana Del Ray</h3>
+            </div>
+
+            <div class="artists-1">
+              <img src="./Harry Styles.jpg" alt="">
+              <h3>Harry Styles</h3>
+            </div>
+
+            <div class="artists-1">
+              <img src="./Billie Eilish.jpg" alt="">
+              <h3>Billie Eilish</h3>
+            </div>
+
+            <div class="artists-button">
+              <button class="view-all-btn">
+                <i class="bi bi-plus-lg"></i>
+                <span>View all</span>
+              </button>
+            </div>
+           </div>
+        <!-- Music Video css sẽ là của albums -->
+          <div class="weekly-4">
+            <h2>Top <span>Albums</span></h2>
+          </div>
+          <div class="albums">
+            <div class="albums-1">
+              <img src="./Adele 21.jpg" alt="">
+              <div class="albums-video">
+                <h4>Adele</h4>
+                <div class="ablumes-row">
+                  <span>Adele</span>
+                  <i class="bi bi-disc"></i>
+                </div>
+              </div>
+            </div>
+
+            <div class="albums-1">
+              <img src="./Beauty Behind the Madnesse 21.jpg" alt="">
+              <div class="albums-video">
+                <h4>Beauty Behind the Madnesse 21</h4>
+                <div class="ablumes-row">
+                  <span>The Weekend</span>
+                  <i class="bi bi-disc"></i>
+                </div>
+              </div>
+            </div>
+
+            <div class="albums-1">
+              <img src="./Scorpion.jpg" alt="">
+              <div class="albums-video">
+                <h4>Scorpion</h4>
+                <div class="ablumes-row">
+                  <span>Drake</span>
+                  <i class="bi bi-disc"></i>
+                </div>
+              </div>
+            </div>
+
+            <div class="albums-1">
+              <img src="./Harry's House.jpg" alt="">
+              <div class="albums-video">
+                <h4>Harry's House</h4>
+                <div class="ablumes-row">
+                  <span>Harry Styles</span>
+                  <i class="bi bi-disc"></i>
+                </div>
+              </div>
+            </div>
+
+            <div class="albums-1">
+              <img src="./Born To Die.jpg" alt="">
+              <div class="albums-video">
+                <h4>Born To Die</h4>
+                <div class="ablumes-row">
+                  <span>Lana Del Ray</span>
+                  <i class="bi bi-disc"></i>
+                </div>
+              </div>
+            </div>
+
+            <div class="artists-button">
+              <button class="view-all-btn">
+                <i class="bi bi-plus-lg"></i>
+                <span>View all</span>
+              </button>
+            </div>
+          </div>
+        <!-- Top Albums css sẽ là menuvideo -->
+        <div class="weekly-5">
+            <h2>Music <span>Video</span></h2>
+          </div>
+
+          <div class="video-list">
+            <div class="video">
+              <div class="video-1">
+                <img src="./Gossip.jpg" alt="">
+                <h2>Gossip</h2>
+                <div>
+                  <span>Måneskin</span>
+                  <span>231K views</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="video">
+              <div class="video-1">
+                <img src="./Someone Like You.jpg" alt="">
+                <h2>Someone Like You</h2>
+                <div>
+                  <span>Adele</span>
+                  <span>3M views</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="video">
+              <div class="video-1">
+                <img src="./Shape Of You.jpg" alt="">
+                <h2>Shape Of You</h2>
+                <div>
+                  <span>Ed Sheeran</span>
+                  <span>5M views</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="artists-button">
+              <button class="view-all-btn">
+                <i class="bi bi-plus-lg"></i>
+                <span>View all</span>
+              </button>
+            </div>
+
+          </div>
+          <!-- Mood Playlists  -->
+        <div class="weekly-6">
+            <h2>Mood<span>Playlists</span></h2>
+        </div>
+        <div class="playlists">
+            <div class="playlists-1">
+              <img src="./sad.jpg" alt="">
+                <div class="ablumes-row">
+                  <h4>Sad Playlist</h4>
+                  <i class="bi bi-music-note-list"></i>
+                </div>
+            </div>
+
+            <div class="playlists-1">
+              <img src="./chill.jpg" alt="">
+                <div class="ablumes-row">
+                  <h4>Chill Playlist</h4>
+                  <i class="bi bi-music-note-list"></i>
+                </div>
+            </div>
+
+            <div class="playlists-1">
+              <img src="./work.jpg" alt="">
+                <div class="ablumes-row">
+                  <h4>Workout Songs</h4>
+                  <i class="bi bi-music-note-list"></i>
+                </div>
+            </div>
+
+            <div class="playlists-1">
+              <img src="./love.jpg" alt="">
+                <div class="ablumes-row">
+                  <h4>Love Playlist</h4>
+                  <i class="bi bi-music-note-list"></i>
+                </div>
+            </div>
+
+            <div class="playlists-1">
+              <img src="./happy.jpg" alt="">
+                <div class="ablumes-row">
+                  <h4>Happy Songs</h4>
+                  <i class="bi bi-music-note-list"></i>
+                </div>
+            </div>
+
+            <div class="artists-button">
+              <button class="view-all-btn">
+                <i class="bi bi-plus-lg"></i>
+                <span>View all</span>
+              </button>
+            </div>
+        </div>
+          <!-- Join Our Platform -->
+        <div class="container">
+              <div class="caption">
+                <h1>Join Our Platform</h1>
+                <p>You can be one of the <span class="pink">members</span>  of our platform by just adding some necessarily information. if you already have an account on our website, you can just hit the <span class="blue"><a href="/Login/loginpage.html">Login button</a></span> .</p>
+              </div>
+
+           <div class="sign-log">
+              <div class="btn-button">
+                <a href="/Login/loginpage.html" class="btn home-login">Login</a>
+                <a href="/Signup/Singup.html" class="btn home-signup">Sign Up</a>
+              </div>
+           </div>
+        </div>
+          <!-- Footer -->
+           <footer class="footer">
+              <div class="footer-about">
+                <h2>About</h2>
+                <p>
+                  Melodies is a website that has been created for over
+                  <span class="pink">5 year’s</span> now and it is one of the most famous
+                  music player website’s in the world. in this website you can listen and
+                  download songs for free. also of you want no limitation you can buy our
+                  <span class="blue">premium pass’s</span>.
+                </p>
+              </div>
+
+              <div class="footer-links">
+                <h2>Melodi</h2>
+                <ul>
+                  <li>Songs</li>
+                  <li>Radio</li>
+                  <li>Podcast</li>
+                </ul>
+              </div>
+
+              <div class="footer-links">
+                <h2>Access</h2>
+                <ul>
+                  <li>Explor</li>
+                  <li>Artists</li>
+                  <li>Playlists</li>
+                  <li>Albums</li>
+                  <li>Trending</li>
+                </ul>
+              </div>
+
+              <div class="footer-links">
+                <h2>Contact</h2>
+                <ul>
+                  <li>About</li>
+                  <li>Policy</li>
+                  <li>Social Media</li>
+                  <li>Support</li>
+                </ul>
+              </div>
+
+              <div class="footer-brand">
+                <h2 class="logo">Melodies</h2>
+                <div class="socials">
+                  <i class="bi bi-facebook"></i>
+                  <i class="bi bi-instagram"></i>
+                  <i class="bi bi-twitter"></i>
+                  <i class="bi bi-telephone"></i>
+                </div>
+              </div>
+            </footer>
+            <div class="copyright">
+              © 2025 <span>DN__TK</span> 
+            </div>
+          <!--viết tiếp bên dưới-->
+        </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

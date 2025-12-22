@@ -1,0 +1,109 @@
+.weekly-6 h2 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 20px;
+  padding: 10px 20px;
+
+  span {
+    color: #2772ff;
+    margin-left: 10px;
+  }
+}
+
+.list-albums {
+  position: relative;
+  padding: 0 40px;
+}
+
+.list-1 {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  padding-bottom: 20px;
+}
+
+.list-1::-webkit-scrollbar {
+  display: none;
+}
+
+.albums-card {
+  width: 180px;
+  height: 246px;
+  background: #1c1c1c;
+  border-radius: 10px;
+  padding: 10px;
+  color: #fff;
+  cursor: pointer;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.albums-card:hover {
+  background: #262626;
+  transform: translateY(-4px);
+}
+
+.albums-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 12px;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.albums-card h4 {
+  font-size: 15px;
+  font-weight: 600;
+  margin: 0 0 6px;
+  white-space: normal;
+  line-height: 1.4;
+}
+
+.albums-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+}
+
+.albums-info p {
+  font-size: 13px;
+  margin: 0;
+  opacity: 0.8;
+}
+
+.albums-info i {
+  font-size: 18px;
+  color: #739fff;
+}
+
+.all-button {
+  position: absolute;
+  right: 40px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.view-all-btn {
+  background: none;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.view-all-btn i {
+  width: 80px;
+  height: 80px;
+  background: #111;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+}

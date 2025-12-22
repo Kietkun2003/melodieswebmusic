@@ -1,0 +1,129 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #3a2333, #1f2235);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #fff;
+}
+
+header {
+  margin-top: 40px;
+  margin-bottom: 30px;
+}
+
+.logo-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+
+  h1 a {
+    font-size: 22px;
+    color: #ff4fd8;
+    text-decoration: none;
+  }
+}
+
+.logo {
+  width: 90px;
+}
+
+@media screen and (max-width: 430px) {
+  body {
+    padding: 0 14px;
+  }
+
+  header {
+    margin-top: 32px;
+    margin-bottom: 24px;
+  }
+
+  .logo {
+    width: 72px;
+  }
+
+  .logo-container h1 a {
+    font-size: 20px;
+  }
+
+  form {
+    width: 100%;
+    max-width: 100%;
+    padding: 22px 18px 26px;
+    border-radius: 22px;
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(10px);
+  }
+
+  form h1 {
+    font-size: 16px;
+    margin-bottom: 18px;
+  }
+
+  input {
+    padding: 14px 18px;
+    font-size: 16px;
+    border-radius: 30px;
+    background: #7c6c78;
+  }
+
+  .form-group1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 14px;
+  }
+
+  .form-group1 a {
+    font-size: 12px;
+    color: #d9b6cb;
+    text-decoration: none;
+  }
+
+  .login-right {
+    padding: 8px 16px;
+    font-size: 13px;
+    border-radius: 16px;
+    background: linear-gradient(90deg, #ff35c7, #ff63d1);
+    border: none;
+    color: #fff;
+    cursor: pointer;
+  }
+
+  .social-login {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 22px;
+  }
+
+  .social-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px;
+    border-radius: 22px;
+    font-size: 14px;
+    background: rgba(255, 255, 255, 0.12);
+    color: #fff;
+    border: none;
+    cursor: pointer;
+  }
+
+  .social-btn.google i {
+    color: #ff4d4d;
+  }
+
+  .social-btn.facebook i {
+    color: #1877f2;
+  }
+}

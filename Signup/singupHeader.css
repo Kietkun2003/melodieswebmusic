@@ -1,0 +1,68 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #3a2233, #1c2238);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+header {
+  width: 100%;
+  background: #4a2b3f;
+  padding: 35px 0 50px;
+  border-bottom-left-radius: 30px;
+  border-bottom-right-radius: 30px;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  h1 a {
+    font-size: 20px;
+    font-weight: 600;
+    color: #ff3ec9;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+  }
+}
+
+.logo {
+  width: 48px;
+  height: auto;
+}
+
+@media screen and (max-width: 430px) {
+  body {
+    padding: 0 12px;
+  }
+
+  header {
+    padding: 20px 0 30px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+  }
+
+  .logo-container {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .logo {
+    width: 40px;
+  }
+
+  .logo-container h1 a {
+    font-size: 18px;
+  }
+}

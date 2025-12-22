@@ -1,0 +1,41 @@
+.weekly-5 h2 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 20px;
+  padding: 20px 20px;
+
+  span {
+    color: #ff2fb2;
+    margin-left: 10px;
+  }
+}
+
+.listento {
+  display: flex;
+  justify-content: space-around;
+  color: #fff;
+  padding: 0px 40px;
+
+  img {
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    top: 1900px;
+    left: 1100px;
+  }
+
+  h3 {
+    font-size: 20px;
+    font-weight: 400px;
+  }
+}
+
+.listento-1 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+  row-gap: 16px;
+}

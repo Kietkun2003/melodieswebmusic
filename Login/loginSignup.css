@@ -1,0 +1,59 @@
+.signup-box {
+  width: 90%;
+  max-width: 360px;
+  margin-top: 25px;
+  padding: 18px 20px;
+  border-radius: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  a {
+    width: 100px;
+    height: 30px;
+    background: #3fa9f5;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 10px;
+    font-size: 13px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+.signup-text h3 {
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.signup-text span {
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+@media screen and (max-width: 430px) {
+  .signup-box {
+    width: 100%;
+    max-width: 100%;
+    padding: 16px 14px;
+    margin-top: 22px;
+    border-radius: 18px;
+  }
+
+  .signup-text h3 {
+    font-size: 13px;
+  }
+
+  .signup-text span {
+    font-size: 11px;
+  }
+
+  .signup-box a {
+    width: 90px;
+    height: 30px;
+    font-size: 12px;
+    border-radius: 10px;
+  }
+}

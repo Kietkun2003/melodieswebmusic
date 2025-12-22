@@ -1,0 +1,57 @@
+.container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  color: azure;
+}
+
+.caption {
+  text-align: start;
+  padding: 20px;
+
+  h1 {
+    font-size: 40px;
+    font-weight: 400px;
+    width: 323px;
+    height: 56px;
+  }
+}
+.pink {
+  color: rgb(228, 35, 170);
+}
+.blue {
+  color: rgb(0, 150, 219);
+
+  a {
+    text-decoration: none;
+  }
+}
+
+.sign-log {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.home-login {
+  width: 187px;
+  height: 53px;
+  background: linear-gradient(90deg, #ff2fb2, #ff5fd2);
+  box-shadow: 0 0 12px rgba(255, 47, 178, 0.7);
+  color: #ffffff;
+  border-radius: 10px;
+  padding: 5px 20px;
+  border: none;
+}
+
+.home-signup {
+  width: 187px;
+  height: 53px;
+  background: #1c1c1c;
+  color: #ffffff;
+  border-radius: 10px;
+  padding: 5px 20px;
+}
+
+.home-login:hover {
+  box-shadow: 0 0 18px rgba(255, 47, 178, 1);
+}

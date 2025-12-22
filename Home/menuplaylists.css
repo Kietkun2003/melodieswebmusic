@@ -1,0 +1,74 @@
+.weekly-6 h2 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 20px;
+  padding: 20px 20px;
+
+  span {
+    color: #fb45ca;
+    margin-left: 10px;
+  }
+}
+
+.playlists {
+  display: flex;
+  justify-content: space-around;
+  padding: 0px 40px;
+  gap: 24px;
+}
+
+.playlists-1 {
+  width: 200px;
+  background: #1c1c1c;
+  border-radius: 16px;
+  overflow: hidden;
+  color: #fff;
+
+  img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    display: block;
+  }
+
+  h4 {
+    font-size: 16px;
+  }
+}
+
+.playlists-1 .playlists-1 .ablumes-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+}
+
+.playlists-1 h4 {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.playlists-1 i {
+  font-size: 18px;
+  color: #ff2fb2;
+}
+
+.playlists-1 {
+  cursor: pointer;
+  transition: background 0.3s ease transform 0.3s ease;
+}
+
+.playlists-1:hover {
+  background: #262626;
+  transform: translateY(-4px);
+}
+
+.playlists-1 img {
+  transition: transform 0.3s ease;
+}
+
+.playlists-1:hover img {
+  transform: scale(1.05);
+}

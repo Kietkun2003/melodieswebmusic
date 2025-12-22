@@ -1,0 +1,91 @@
+.weekly-3 h2 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 20px;
+
+  span {
+    color: #ff2fb2;
+    margin-left: 10px;
+  }
+}
+
+.artists {
+  display: flex;
+  justify-content: space-around;
+  color: #fff;
+  padding: 0px 40px;
+
+  img {
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    top: 1900px;
+    left: 1100px;
+  }
+  h3 {
+    font-size: 20px;
+    font-weight: 400px;
+  }
+
+  i {
+    width: 62px;
+    height: 62px;
+    background: #111;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+    margin-bottom: 10px;
+    font: weight 800px;
+  }
+}
+
+.artists-1 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+}
+
+.artists-button {
+  display: flex;
+  justify-content: center;
+}
+
+.view-all-btn {
+  background: none;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 32px;
+
+  i {
+    width: 80px;
+    height: 80px;
+    background: #111;
+    border-radius: 50%;
+    font-size: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  span {
+    font-size: 20px;
+    font-weight: 600;
+  }
+}
+.artists-1:hover img,
+.view-all-btn:hover i {
+  transform: scale(1.05);
+}
+
+.artists-1,
+.view-all-btn {
+  cursor: pointer;
+}
